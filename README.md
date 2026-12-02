@@ -1,8 +1,8 @@
-# Belajar React
+# Learning React
 
-Repositori latihan dasar mengenal **React** dan **Vite** (komponen awal dan halaman *Hello World*).
+Introductory practice repository for learning **React** fundamentals with **Vite** (basic components and *Hello World* exercises).
 
-## Cara Menjalankan
+## Quick Start
 
 ```bash
 npm install
